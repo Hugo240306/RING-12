@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>RING 12 · Todo sobre boxeo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bx" viewBox="0 0 60 60"><circle cx="30" cy="20" r="10" fill="currentColor"/><path d="M8 60Q8 36 30 34Q52 36 52 60Z" fill="currentColor"/><circle cx="19" cy="28" r="7" fill="#d7191f"/><circle cx="41" cy="28" r="7" fill="#d7191f"/></symbol></svg>
+<nav><span class="logo bb">🥊 RING 12</span><a href="#r2">Pesos</a><a href="#r3">Campeones</a><a href="#r4">Leyendas</a><a href="#r5">Peleas</a></nav>
+
+<header class="hero">
+<small>La gran velada · Todo sobre boxeo</small>
+<h1>RING <b>12</b></h1>
+<p>Doce asaltos, cuatro cinturones y una sola verdad: en el ring no hay dónde esconderse.</p>
+<div class="timer"><span>🔔 ROUND <span id="rn">1</span></span><span id="tm">3:00</span></div>
+<div class="ropes"><i></i><i></i><i></i></div>
+</header>
+
+<section id="r2">
+<div class="rd"><span>ROUND 1</span><h2>Categorías de peso</h2></div>
+<div class="tbl"><table>
+<tr><th>División</th><th>Límite (lb)</th><th>Límite (kg)</th></tr>
+<tr><td>Minimosca (paja)</td><td>105</td><td>47,6</td></tr>
+<tr><td>Mosca ligera</td><td>108</td><td>49,0</td></tr>
+<tr><td>Mosca</td><td>112</td><td>50,8</td></tr>
+<tr><td>Supermosca</td><td>115</td><td>52,2</td></tr>
+<tr><td>Gallo</td><td>118</td><td>53,5</td></tr>
+<tr><td>Supergallo</td><td>122</td><td>55,3</td></tr>
+<tr><td>Pluma</td><td>126</td><td>57,2</td></tr>
+<tr><td>Superpluma</td><td>130</td><td>59,0</td></tr>
+<tr><td>Ligero</td><td>135</td><td>61,2</td></tr>
+<tr><td>Superligero</td><td>140</td><td>63,5</td></tr>
+<tr><td>Wélter</td><td>147</td><td>66,7</td></tr>
+<tr><td>Superwélter</td><td>154</td><td>69,9</td></tr>
+<tr><td>Medio</td><td>160</td><td>72,6</td></tr>
+<tr><td>Supermedio</td><td>168</td><td>76,2</td></tr>
+<tr><td>Semipesado</td><td>175</td><td>79,4</td></tr>
+<tr><td>Crucero</td><td>200</td><td>90,7</td></tr>
+<tr><td>Pesado</td><td>más de 200</td><td>más de 90,7</td></tr>
+</table></div>
+</section>
+
+<section id="r3">
+<div class="rd"><span>ROUND 2</span><h2>Campeones y cinturones</h2></div>
+<p style="color:var(--mut)">Cuatro organizaciones reparten los títulos mundiales: <b style="color:#e8c13a">WBA</b>, <b style="color:#3fae5a">WBC</b>, <b style="color:#d7191f">IBF</b> y <b>WBO</b>. Filtra por cinturón:</p>
+<div class="filters" id="fl"></div>
+<div class="grid" id="belts"></div>
+<div class="note">⚠ Datos consultados el 15 dic 2026 en listas públicas (ESPN, BoxRec y prensa). Los cinturones cambian muy rápido, hay campeones «regulares», interinos y vacantes, y las fuentes no siempre coinciden. Lo marcado con «verificar» es el menos fiable. Antes de citarlo en algo serio, confirma en <b>boxrec.com</b> o en la web de cada organización. Las categorías que no aparecen es porque no pude confirmar sus campeones.</div>
+</section>
+
+<section id="r4">
+<div class="rd"><span>ROUND 3</span><h2>Leyendas</h2></div>
+<div class="grid">
+<div class="card legend"><i class="pt"><svg viewBox="0 0 60 60"><use href="#bx"/></svg><img src="img/ali.jpg" alt="Muhammad Ali" onerror="this.remove()"><u>ALI</u></i><div><h3>Muhammad Ali</h3><p>«El más grande». Tres veces campeón del mundo de los pesados; ganó a Foreman en el «Rumble in the Jungle» (1974).</p></div></div>
+<div class="card legend"><i class="pt"><svg viewBox="0 0 60 60"><use href="#bx"/></svg><img src="img/sugar-ray-robinson.jpg" alt="Sugar Ray Robinson" onerror="this.remove()"><u>SRR</u></i><div><h3>Sugar Ray Robinson</h3><p>Considerado por muchos el mejor libra por libra de la historia, campeón en wélter y medio.</p></div></div>
+<div class="card legend"><i class="pt"><svg viewBox="0 0 60 60"><use href="#bx"/></svg><img src="img/marciano.jpg" alt="Rocky Marciano" onerror="this.remove()"><u>49-0</u></i><div><h3>Rocky Marciano</h3><p>Campeón de los pesados que se retiró invicto: 49 victorias y ninguna derrota.</p></div></div>
+<div class="card legend"><i class="pt"><svg viewBox="0 0 60 60"><use href="#bx"/></svg><img src="img/tyson.jpg" alt="Mike Tyson" onerror="this.remove()"><u>TYSON</u></i><div><h3>Mike Tyson</h3><p>En 1986 se convirtió, con 20 años, en el campeón de los pesados más joven de la historia.</p></div></div>
+<div class="card legend"><i class="pt"><svg viewBox="0 0 60 60"><use href="#bx"/></svg><img src="img/duran.jpg" alt="Roberto Durán" onerror="this.remove()"><u>DURÁN</u></i><div><h3>Roberto Durán</h3><p>«Manos de Piedra». Campeón en varias categorías, desde el ligero hasta el supermedio.</p></div></div>
+<div class="card legend"><i class="pt"><svg viewBox="0 0 60 60"><use href="#bx"/></svg><img src="img/pacquiao.jpg" alt="Manny Pacquiao" onerror="this.remove()"><u>PACMAN</u></i><div><h3>Manny Pacquiao</h3><p>Único campeón mundial en ocho divisiones distintas.</p></div></div>
+</div>
+</section>
+
+<section id="r5">
+<div class="rd"><span>ROUND 4</span><h2>Peleas para la historia</h2></div>
+<div class="grid">
+<div class="card legend"><b>’38</b><div><h3>Louis vs Schmeling</h3><p>La revancha en Nueva York: Joe Louis noqueó a Max Schmeling en el primer asalto.</p><a class="lk" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Louis+vs+Schmeling+1938+pelea+completa">▶ Buscar pelea</a></div></div>
+<div class="card legend"><b>’74</b><div><h3>Rumble in the Jungle</h3><p>Ali vs Foreman en Kinshasa (Zaire). Ali recuperó el título con su famosa estrategia de «rope-a-dope».</p><a class="lk" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Ali+vs+Foreman+Rumble+in+the+Jungle+pelea+completa">▶ Buscar pelea</a></div></div>
+<div class="card legend"><b>’75</b><div><h3>Thrilla in Manila</h3><p>Ali vs Frazier, la tercera y brutal pelea entre ambos. Frazier no salió al asalto 15.</p><a class="lk" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Ali+vs+Frazier+Thrilla+in+Manila+pelea+completa">▶ Buscar pelea</a></div></div>
+<div class="card legend"><b>’85</b><div><h3>Hagler vs Hearns</h3><p>«The War»: tres asaltos de ritmo salvaje que terminaron con KO de Hagler.</p><a class="lk" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Hagler+vs+Hearns+1985+pelea+completa">▶ Buscar pelea</a></div></div>
+<div class="card legend"><b>’90</b><div><h3>Douglas vs Tyson</h3><p>En Tokio, Buster Douglas noqueó a un Tyson invicto en una de las mayores sorpresas del deporte.</p><a class="lk" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Buster+Douglas+vs+Tyson+1990+pelea+completa">▶ Buscar pelea</a></div></div>
+<div class="card legend"><b>’15</b><div><h3>Mayweather vs Pacquiao</h3><p>«La pelea del siglo» en Las Vegas: Mayweather ganó por decisión unánime.</p><a class="lk" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Mayweather+vs+Pacquiao+2015+pelea+completa">▶ Buscar pelea</a></div></div>
+</div>
+</section>
+
+<footer>RING 12 · Web de fans de boxeo · 🥊 Cuida tu guardia.</footer>
+
+<script>
+var D=[
+["Pesado","200+ lb",{WBA:"Murat Gassiev",WBC:"Agit Kabayel",IBF:null,WBO:"Daniel Dubois"},"verificar"],
+["Crucero","200 lb",{WBA:null,WBC:"Norair Mikaeljan",IBF:null,WBO:"David Benavidez"},"verificar"],
+["Superwélter","154 lb",{WBA:"Xander Zayas",WBC:"Sebastian Fundora",IBF:"Josh Kelly",WBO:null}],
+["Superligero","140 lb",{WBA:"Gary Antuanne Russell",WBC:"Dalton Smith",IBF:null,WBO:"Shakur Stevenson"}],
+["Superpluma","130 lb",{WBA:"Anthony Cacace",WBC:"O’Shaquie Foster",IBF:"O’Shaquie Foster",WBO:"O’Shaquie Foster"},"WBA: verificar"],
+["Pluma","126 lb",{WBA:"Brandon Figueroa",WBC:"Bruce Carrington",IBF:"Angelo Leo",WBO:"Rafael Espinoza"},"verificar"],
+["Supergallo","122 lb",{WBA:"Naoya Inoue",WBC:"Naoya Inoue",IBF:"Naoya Inoue",WBO:"Naoya Inoue"},"verificar"],
+["Minimosca","105 lb",{WBA:"Oscar Collazo",WBC:null,IBF:"Pedro Taduran",WBO:"Oscar Collazo"},"verificar"],
+["Wélter (femenino)","147 lb",{WBA:"Lauren Price",WBC:"Lauren Price",IBF:"Lauren Price",WBO:null}]
+];
+var O=["WBA","WBC","IBF","WBO"],cur="Todos",fl=document.getElementById("fl"),bl=document.getElementById("belts");
+["Todos"].concat(O).forEach(function(o){var b=document.createElement("button");b.textContent=o;b.className=o==="Todos"?"on":"";b.onclick=function(){cur=o;[].forEach.call(fl.children,function(x){x.className=x===b?"on":""});draw()};fl.appendChild(b)});
+function draw(){bl.innerHTML=D.map(function(d){return '<div class="belt"><h3>'+d[0]+'<em>'+d[1]+(d[3]?' · '+d[3]:'')+'</em></h3><ul>'+O.map(function(o){var v=d[2][o];return '<li class="'+o+(cur!=="Todos"&&cur!==o?' dim':'')+'"><b>'+o+'</b>'+(v?v:'<i>sin confirmar / vacante</i>')+'</li>'}).join('')+'</ul></div>'}).join('')}
+draw();
+var s=180,r=1,t=document.getElementById("tm"),n=document.getElementById("rn"),rest=false;
+setInterval(function(){s--;if(s<0){rest=!rest;s=rest?60:180;if(!rest)r=r%12+1;n.textContent=rest?"· DESCANSO":r}
+t.textContent=Math.floor(s/60)+":"+("0"+s%60).slice(-2)},1000);
+</script>
+</body>
+</html>
